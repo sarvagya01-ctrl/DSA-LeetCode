@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 14 (Easy: 6, Medium: 7, Hard: 1)
+Solved: 15 (Easy: 7, Medium: 7, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Solved: 14 (Easy: 6, Medium: 7, Hard: 1)
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-02 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-02 |
 | 507 | [Perfect Number](507-perfect-number/) | Easy | 2026-12-02 |
+| 66 | [Plus One](66-plus-one/) | Easy | 2026-12-02 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-02 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-02 |
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | 2026-12-02 |
@@ -19,5 +20,5 @@ Solved: 14 (Easy: 6, Medium: 7, Hard: 1)
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-02 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-02 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-02 |
-| 66 | [Plus One](66-plus-one/) | Easy | 2026-12-02 |
+| 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-02 |
 <!-- LEETHUB:TABLE:END -->
