@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 13 (Easy: 5, Medium: 7, Hard: 1)
+Solved: 14 (Easy: 6, Medium: 7, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -19,4 +19,5 @@ Solved: 13 (Easy: 5, Medium: 7, Hard: 1)
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-02 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-02 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-02 |
+| 66 | [Plus One](66-plus-one/) | Easy | 2026-12-02 |
 <!-- LEETHUB:TABLE:END -->
