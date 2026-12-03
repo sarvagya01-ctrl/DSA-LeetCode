@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 18 (Easy: 10, Medium: 7, Hard: 1)
+Solved: 19 (Easy: 11, Medium: 7, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Solved: 18 (Easy: 10, Medium: 7, Hard: 1)
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-03 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-03 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-03 |
+| 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-03 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-03 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-03 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-03 |
@@ -23,5 +24,5 @@ Solved: 18 (Easy: 10, Medium: 7, Hard: 1)
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-03 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-03 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-03 |
-| 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-03 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-03 |
 <!-- LEETHUB:TABLE:END -->
