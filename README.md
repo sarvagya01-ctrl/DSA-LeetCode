@@ -1,4 +1,4 @@
-# DSA-LeetCode
+# DSA-MyLeetCodesolutions
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
