@@ -12,6 +12,7 @@ Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-04 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-04 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-04 |
+| 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-04 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-04 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-04 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-04 |
@@ -25,5 +26,4 @@ Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-04 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-04 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-04 |
-| 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
