@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 24 (Easy: 15, Medium: 8, Hard: 1)
+Solved: 25 (Easy: 16, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -27,7 +27,8 @@ Solved: 24 (Easy: 15, Medium: 8, Hard: 1)
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-05 |
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-05 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-05 |
+| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-05 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-05 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-05 |
-| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-05 |
+| 455 | [Assign Cookies](455-assign-cookies/) | Easy | 2026-12-05 |
 <!-- LEETHUB:TABLE:END -->
