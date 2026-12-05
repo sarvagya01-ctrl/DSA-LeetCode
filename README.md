@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 23 (Easy: 14, Medium: 8, Hard: 1)
+Solved: 24 (Easy: 15, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Solved: 23 (Easy: 14, Medium: 8, Hard: 1)
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-05 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-05 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-05 |
+| 2149 | [Rearrange Array Elements by Sign](2149-rearrange-array-elements-by-sign/) | Medium | 2026-12-05 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-05 |
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | 2026-12-05 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-05 |
@@ -28,5 +29,5 @@ Solved: 23 (Easy: 14, Medium: 8, Hard: 1)
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-05 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-05 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-05 |
-| 2149 | [Rearrange Array Elements by Sign](2149-rearrange-array-elements-by-sign/) | Medium | 2026-12-05 |
+| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-05 |
 <!-- LEETHUB:TABLE:END -->
