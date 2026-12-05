@@ -2,10 +2,11 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 25 (Easy: 16, Medium: 8, Hard: 1)
+Solved: 26 (Easy: 17, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 455 | [Assign Cookies](455-assign-cookies/) | Easy | 2026-12-05 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-05 |
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-05 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-05 |
@@ -30,5 +31,5 @@ Solved: 25 (Easy: 16, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-05 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-05 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-05 |
-| 455 | [Assign Cookies](455-assign-cookies/) | Easy | 2026-12-05 |
+| 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-05 |
 <!-- LEETHUB:TABLE:END -->
