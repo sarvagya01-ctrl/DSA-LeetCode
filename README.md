@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 28 (Easy: 19, Medium: 8, Hard: 1)
+Solved: 29 (Easy: 20, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -28,10 +28,11 @@ Solved: 28 (Easy: 19, Medium: 8, Hard: 1)
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | 2026-12-06 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-06 |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-06 |
+| 645 | [Set Mismatch](645-set-mismatch/) | Easy | 2026-12-06 |
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-06 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-06 |
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-06 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-06 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-06 |
-| 645 | [Set Mismatch](645-set-mismatch/) | Easy | 2026-12-06 |
+| 717 | [1-bit and 2-bit Characters](717-1-bit-and-2-bit-characters/) | Easy | 2026-12-06 |
 <!-- LEETHUB:TABLE:END -->
