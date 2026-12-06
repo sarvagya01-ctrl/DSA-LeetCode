@@ -13,6 +13,7 @@ Solved: 27 (Easy: 18, Medium: 8, Hard: 1)
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-06 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-06 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-06 |
+| 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-06 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-06 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-06 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-06 |
@@ -32,5 +33,4 @@ Solved: 27 (Easy: 18, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-06 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-06 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-06 |
-| 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-06 |
 <!-- LEETHUB:TABLE:END -->
