@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 31 (Easy: 22, Medium: 8, Hard: 1)
+Solved: 32 (Easy: 23, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -37,4 +37,5 @@ Solved: 31 (Easy: 22, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-07 |
+| 258 | [Add Digits](258-add-digits/) | Easy | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
