@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 30 (Easy: 21, Medium: 8, Hard: 1)
+Solved: 31 (Easy: 22, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Solved: 30 (Easy: 21, Medium: 8, Hard: 1)
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-07 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-07 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-07 |
+| 1051 | [Height Checker](1051-height-checker/) | Easy | 2026-12-07 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-07 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-07 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-07 |
@@ -35,5 +36,5 @@ Solved: 30 (Easy: 21, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-07 |
-| 1051 | [Height Checker](1051-height-checker/) | Easy | 2026-12-07 |
+| 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
