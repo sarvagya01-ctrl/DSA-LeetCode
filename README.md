@@ -35,8 +35,8 @@ Solved: 33 (Easy: 24, Medium: 8, Hard: 1)
 | 645 | [Set Mismatch](645-set-mismatch/) | Easy | 2026-12-08 |
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-08 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-08 |
+| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-08 |
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-08 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-08 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-08 |
-| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
