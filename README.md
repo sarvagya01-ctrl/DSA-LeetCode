@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 33 (Easy: 24, Medium: 8, Hard: 1)
+Solved: 34 (Easy: 25, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -39,4 +39,5 @@ Solved: 33 (Easy: 24, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-08 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-08 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-08 |
+| 1304 | [Find N Unique Integers Sum up to Zero](1304-find-n-unique-integers-sum-up-to-zero/) | Easy | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
