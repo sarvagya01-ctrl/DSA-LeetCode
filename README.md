@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 35 (Easy: 26, Medium: 8, Hard: 1)
+Solved: 36 (Easy: 27, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Solved: 35 (Easy: 26, Medium: 8, Hard: 1)
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-09 |
 | 1051 | [Height Checker](1051-height-checker/) | Easy | 2026-12-09 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-09 |
+| 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-09 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-09 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-09 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-09 |
@@ -40,5 +41,5 @@ Solved: 35 (Easy: 26, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-09 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-09 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-09 |
-| 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-09 |
+| 1464 | [Maximum Product of Two Elements in an Array](1464-maximum-product-of-two-elements-in-an-array/) | Easy | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
