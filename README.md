@@ -2,13 +2,14 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 37 (Easy: 28, Medium: 8, Hard: 1)
+Solved: 38 (Easy: 29, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 717 | [1-bit and 2-bit Characters](717-1-bit-and-2-bit-characters/) | Easy | 2026-12-09 |
 | 258 | [Add Digits](258-add-digits/) | Easy | 2026-12-09 |
 | 455 | [Assign Cookies](455-assign-cookies/) | Easy | 2026-12-09 |
+| 1491 | [Average Salary Excluding the Minimum and Maximum Salary](1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | 2026-12-09 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-09 |
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-09 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-09 |
@@ -42,5 +43,5 @@ Solved: 37 (Easy: 28, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-09 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-09 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-09 |
-| 1491 | [Average Salary Excluding the Minimum and Maximum Salary](1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | 2026-12-09 |
+| 1502 | [Can Make Arithmetic Progression From Sequence](1502-can-make-arithmetic-progression-from-sequence/) | Easy | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
