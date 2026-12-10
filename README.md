@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 39 (Easy: 30, Medium: 8, Hard: 1)
+Solved: 40 (Easy: 31, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Solved: 39 (Easy: 30, Medium: 8, Hard: 1)
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-10 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-10 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-10 |
+| 1512 | [Number of Good Pairs](1512-number-of-good-pairs/) | Easy | 2026-12-10 |
 | 507 | [Perfect Number](507-perfect-number/) | Easy | 2026-12-10 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-10 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-10 |
@@ -44,5 +45,5 @@ Solved: 39 (Easy: 30, Medium: 8, Hard: 1)
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-10 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-10 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
-| 1512 | [Number of Good Pairs](1512-number-of-good-pairs/) | Easy | 2026-12-10 |
+| 1550 | [Three Consecutive Odds](1550-three-consecutive-odds/) | Easy | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
