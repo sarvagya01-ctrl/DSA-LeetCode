@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 41 (Easy: 32, Medium: 8, Hard: 1)
+Solved: 42 (Easy: 33, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Solved: 41 (Easy: 32, Medium: 8, Hard: 1)
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-11 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-11 |
 | 1464 | [Maximum Product of Two Elements in an Array](1464-maximum-product-of-two-elements-in-an-array/) | Easy | 2026-12-11 |
+| 1619 | [Mean of Array After Removing Some Elements](1619-mean-of-array-after-removing-some-elements/) | Easy | 2026-12-11 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-11 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-11 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-11 |
@@ -46,5 +47,5 @@ Solved: 41 (Easy: 32, Medium: 8, Hard: 1)
 | 1550 | [Three Consecutive Odds](1550-three-consecutive-odds/) | Easy | 2026-12-11 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
-| 1619 | [Mean of Array After Removing Some Elements](1619-mean-of-array-after-removing-some-elements/) | Easy | 2026-12-11 |
+| 1646 | [Get Maximum in Generated Array](1646-get-maximum-in-generated-array/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
