@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 42 (Easy: 33, Medium: 8, Hard: 1)
+Solved: 43 (Easy: 34, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Solved: 42 (Easy: 33, Medium: 8, Hard: 1)
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-11 |
 | 1304 | [Find N Unique Integers Sum up to Zero](1304-find-n-unique-integers-sum-up-to-zero/) | Easy | 2026-12-11 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-11 |
+| 1646 | [Get Maximum in Generated Array](1646-get-maximum-in-generated-array/) | Easy | 2026-12-11 |
 | 1051 | [Height Checker](1051-height-checker/) | Easy | 2026-12-11 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-11 |
 | 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-11 |
@@ -47,5 +48,5 @@ Solved: 42 (Easy: 33, Medium: 8, Hard: 1)
 | 1550 | [Three Consecutive Odds](1550-three-consecutive-odds/) | Easy | 2026-12-11 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
-| 1646 | [Get Maximum in Generated Array](1646-get-maximum-in-generated-array/) | Easy | 2026-12-11 |
+| 1748 | [Sum of Unique Elements](1748-sum-of-unique-elements/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
