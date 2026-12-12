@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 45 (Easy: 36, Medium: 8, Hard: 1)
+Solved: 46 (Easy: 37, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Solved: 45 (Easy: 36, Medium: 8, Hard: 1)
 | 1464 | [Maximum Product of Two Elements in an Array](1464-maximum-product-of-two-elements-in-an-array/) | Easy | 2026-12-12 |
 | 1619 | [Mean of Array After Removing Some Elements](1619-mean-of-array-after-removing-some-elements/) | Easy | 2026-12-12 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-12 |
+| 1848 | [Minimum Distance to the Target Element](1848-minimum-distance-to-the-target-element/) | Easy | 2026-12-12 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-12 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-12 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-12 |
@@ -50,5 +51,5 @@ Solved: 45 (Easy: 36, Medium: 8, Hard: 1)
 | 1550 | [Three Consecutive Odds](1550-three-consecutive-odds/) | Easy | 2026-12-12 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
-| 1848 | [Minimum Distance to the Target Element](1848-minimum-distance-to-the-target-element/) | Easy | 2026-12-12 |
+| 1394 | [Find Lucky Integer in an Array](1394-find-lucky-integer-in-an-array/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
