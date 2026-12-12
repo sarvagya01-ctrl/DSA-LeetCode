@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 44 (Easy: 35, Medium: 8, Hard: 1)
+Solved: 45 (Easy: 36, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Solved: 44 (Easy: 35, Medium: 8, Hard: 1)
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-12 |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-12 |
 | 645 | [Set Mismatch](645-set-mismatch/) | Easy | 2026-12-12 |
+| 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-12 |
 | 136 | [Single Number](136-single-number/) | Easy | 2026-12-12 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-12 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-12 |
@@ -49,5 +50,5 @@ Solved: 44 (Easy: 35, Medium: 8, Hard: 1)
 | 1550 | [Three Consecutive Odds](1550-three-consecutive-odds/) | Easy | 2026-12-12 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
-| 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-12 |
+| 1848 | [Minimum Distance to the Target Element](1848-minimum-distance-to-the-target-element/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
