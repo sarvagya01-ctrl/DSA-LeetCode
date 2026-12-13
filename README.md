@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 47 (Easy: 38, Medium: 8, Hard: 1)
+Solved: 48 (Easy: 39, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -53,4 +53,5 @@ Solved: 47 (Easy: 38, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-13 |
+| 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
