@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 49 (Easy: 40, Medium: 8, Hard: 1)
+Solved: 50 (Easy: 41, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Solved: 49 (Easy: 40, Medium: 8, Hard: 1)
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-14 |
 | 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-14 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-14 |
+| 1913 | [Maximum Product Difference Between Two Pairs](1913-maximum-product-difference-between-two-pairs/) | Easy | 2026-12-14 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | 2026-12-14 |
 | 1464 | [Maximum Product of Two Elements in an Array](1464-maximum-product-of-two-elements-in-an-array/) | Easy | 2026-12-14 |
 | 1619 | [Mean of Array After Removing Some Elements](1619-mean-of-array-after-removing-some-elements/) | Easy | 2026-12-14 |
@@ -54,5 +55,5 @@ Solved: 49 (Easy: 40, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-14 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-14 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-14 |
-| 1913 | [Maximum Product Difference Between Two Pairs](1913-maximum-product-difference-between-two-pairs/) | Easy | 2026-12-14 |
+| 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-14 |
 <!-- LEETHUB:TABLE:END -->
