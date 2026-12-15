@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 51 (Easy: 42, Medium: 8, Hard: 1)
+Solved: 52 (Easy: 43, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Solved: 51 (Easy: 42, Medium: 8, Hard: 1)
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-15 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-15 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-15 |
+| 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | Easy | 2026-12-15 |
 | 1394 | [Find Lucky Integer in an Array](1394-find-lucky-integer-in-an-array/) | Easy | 2026-12-15 |
 | 1304 | [Find N Unique Integers Sum up to Zero](1304-find-n-unique-integers-sum-up-to-zero/) | Easy | 2026-12-15 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-15 |
@@ -56,5 +57,5 @@ Solved: 51 (Easy: 42, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-15 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-15 |
-| 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | Easy | 2026-12-15 |
+| 2057 | [Smallest Index With Equal Value](2057-smallest-index-with-equal-value/) | Easy | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
