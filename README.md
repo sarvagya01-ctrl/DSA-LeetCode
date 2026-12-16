@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 53 (Easy: 44, Medium: 8, Hard: 1)
+Solved: 54 (Easy: 45, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Solved: 53 (Easy: 44, Medium: 8, Hard: 1)
 | 1464 | [Maximum Product of Two Elements in an Array](1464-maximum-product-of-two-elements-in-an-array/) | Easy | 2026-12-16 |
 | 1619 | [Mean of Array After Removing Some Elements](1619-mean-of-array-after-removing-some-elements/) | Easy | 2026-12-16 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-16 |
+| 2144 | [Minimum Cost of Buying Candies With Discount](2144-minimum-cost-of-buying-candies-with-discount/) | Easy | 2026-12-16 |
 | 1848 | [Minimum Distance to the Target Element](1848-minimum-distance-to-the-target-element/) | Easy | 2026-12-16 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-16 |
 | 896 | [Monotonic Array](896-monotonic-array/) | Easy | 2026-12-16 |
@@ -58,5 +59,5 @@ Solved: 53 (Easy: 44, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-16 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-16 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-16 |
-| 2144 | [Minimum Cost of Buying Candies With Discount](2144-minimum-cost-of-buying-candies-with-discount/) | Easy | 2026-12-16 |
+| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
