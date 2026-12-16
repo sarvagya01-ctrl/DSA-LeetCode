@@ -1,15 +1,17 @@
-// 2 ms | 14 MB
+// 0 ms | 13.9 MB
 class Solution {
 public:
     int findFinalValue(vector<int>& nums, int original) {
         int n=nums.size();
-        sort(nums.begin(),nums.end());
-        for(int i=0;i<n;i++){
-            int num=original;
-            if(nums[i]==num){
-                num*=2;
+        int i=0;
+        while(i<n){
+            if(nums[i]==original){
+                original*=2;
+                i=0;
+            }else{
+                i++;
             }
-            original=num;
-        }return original;
+        }
+        return original;
     }
 };
