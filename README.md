@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 54 (Easy: 45, Medium: 8, Hard: 1)
+Solved: 55 (Easy: 46, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Solved: 54 (Easy: 45, Medium: 8, Hard: 1)
 | 1502 | [Can Make Arithmetic Progression From Sequence](1502-can-make-arithmetic-progression-from-sequence/) | Easy | 2026-12-16 |
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-16 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-16 |
+| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy | 2026-12-16 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-12-16 |
 | 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | Easy | 2026-12-16 |
 | 1394 | [Find Lucky Integer in an Array](1394-find-lucky-integer-in-an-array/) | Easy | 2026-12-16 |
@@ -59,5 +60,5 @@ Solved: 54 (Easy: 45, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-16 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-16 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-16 |
-| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy | 2026-12-16 |
+| 2154 | [Keep Multiplying Found Values by Two](2154-keep-multiplying-found-values-by-two/) | Easy | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
