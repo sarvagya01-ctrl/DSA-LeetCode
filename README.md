@@ -24,6 +24,7 @@ Solved: 55 (Easy: 46, Medium: 8, Hard: 1)
 | 1646 | [Get Maximum in Generated Array](1646-get-maximum-in-generated-array/) | Easy | 2026-12-16 |
 | 1051 | [Height Checker](1051-height-checker/) | Easy | 2026-12-16 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-16 |
+| 2154 | [Keep Multiplying Found Values by Two](2154-keep-multiplying-found-values-by-two/) | Easy | 2026-12-16 |
 | 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-16 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | 2026-12-16 |
 | 1913 | [Maximum Product Difference Between Two Pairs](1913-maximum-product-difference-between-two-pairs/) | Easy | 2026-12-16 |
@@ -60,5 +61,4 @@ Solved: 55 (Easy: 46, Medium: 8, Hard: 1)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-16 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-16 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | 2026-12-16 |
-| 2154 | [Keep Multiplying Found Values by Two](2154-keep-multiplying-found-values-by-two/) | Easy | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
