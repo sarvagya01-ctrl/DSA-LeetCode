@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 7 (Easy: 7, Medium: 0, Hard: 0)
+Solved: 8 (Easy: 8, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,4 +13,5 @@ Solved: 7 (Easy: 7, Medium: 0, Hard: 0)
 | 2465 | [Number of Distinct Averages](2465-number-of-distinct-averages/) | Easy | 2026-12-19 |
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-19 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-19 |
+| 2535 | [Difference Between Element Sum and Digit Sum of an Array](2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | 2026-12-19 |
 <!-- LEETHUB:TABLE:END -->
