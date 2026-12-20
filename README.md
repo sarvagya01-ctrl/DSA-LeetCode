@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 11 (Easy: 11, Medium: 0, Hard: 0)
+Solved: 12 (Easy: 12, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -11,10 +11,11 @@ Solved: 11 (Easy: 11, Medium: 0, Hard: 0)
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | 2026-12-20 |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](2441-largest-positive-integer-that-exists-with-its-negative/) | Easy | 2026-12-20 |
 | 2574 | [Left and Right Sum Differences](2574-left-and-right-sum-differences/) | Easy | 2026-12-20 |
+| 2656 | [Maximum Sum With Exactly K Elements ](2656-maximum-sum-with-exactly-k-elements/) | Easy | 2026-12-20 |
 | 2293 | [Min Max Game](2293-min-max-game/) | Easy | 2026-12-20 |
 | 2404 | [Most Frequent Even Element](2404-most-frequent-even-element/) | Easy | 2026-12-20 |
 | 2465 | [Number of Distinct Averages](2465-number-of-distinct-averages/) | Easy | 2026-12-20 |
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-20 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-20 |
-| 2656 | [Maximum Sum With Exactly K Elements ](2656-maximum-sum-with-exactly-k-elements/) | Easy | 2026-12-20 |
+| 2660 | [Determine the Winner of a Bowling Game](2660-determine-the-winner-of-a-bowling-game/) | Easy | 2026-12-20 |
 <!-- LEETHUB:TABLE:END -->
