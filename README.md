@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 16 (Easy: 16, Medium: 0, Hard: 0)
+Solved: 17 (Easy: 17, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Solved: 16 (Easy: 16, Medium: 0, Hard: 0)
 | 2549 | [Count Distinct Numbers on Board](2549-count-distinct-numbers-on-board/) | Easy | 2026-12-22 |
 | 2660 | [Determine the Winner of a Bowling Game](2660-determine-the-winner-of-a-bowling-game/) | Easy | 2026-12-22 |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | 2026-12-22 |
+| 2951 | [Find the Peaks](2951-find-the-peaks/) | Easy | 2026-12-22 |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](2441-largest-positive-integer-that-exists-with-its-negative/) | Easy | 2026-12-22 |
 | 2574 | [Left and Right Sum Differences](2574-left-and-right-sum-differences/) | Easy | 2026-12-22 |
 | 2656 | [Maximum Sum With Exactly K Elements ](2656-maximum-sum-with-exactly-k-elements/) | Easy | 2026-12-22 |
@@ -21,5 +22,5 @@ Solved: 16 (Easy: 16, Medium: 0, Hard: 0)
 | 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-22 |
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-22 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-22 |
-| 2951 | [Find the Peaks](2951-find-the-peaks/) | Easy | 2026-12-22 |
+| 2974 | [Minimum Number Game](2974-minimum-number-game/) | Easy | 2026-12-22 |
 <!-- LEETHUB:TABLE:END -->
