@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 21 (Easy: 21, Medium: 0, Hard: 0)
+Solved: 22 (Easy: 22, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -20,11 +20,12 @@ Solved: 21 (Easy: 21, Medium: 0, Hard: 0)
 | 2293 | [Min Max Game](2293-min-max-game/) | Easy | 2026-12-25 |
 | 2974 | [Minimum Number Game](2974-minimum-number-game/) | Easy | 2026-12-25 |
 | 2404 | [Most Frequent Even Element](2404-most-frequent-even-element/) | Easy | 2026-12-25 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-25 |
 | 2733 | [Neither Minimum nor Maximum](2733-neither-minimum-nor-maximum/) | Easy | 2026-12-25 |
 | 2465 | [Number of Distinct Averages](2465-number-of-distinct-averages/) | Easy | 2026-12-25 |
 | 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-25 |
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-25 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-25 |
 | 2032 | [Two Out of Three](2032-two-out-of-three/) | Easy | 2026-12-25 |
-| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-25 |
+| 2460 | [Apply Operations to an Array](2460-apply-operations-to-an-array/) | Easy | 2026-12-25 |
 <!-- LEETHUB:TABLE:END -->
