@@ -2,10 +2,11 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 22 (Easy: 22, Medium: 0, Hard: 0)
+Solved: 23 (Easy: 23, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 2460 | [Apply Operations to an Array](2460-apply-operations-to-an-array/) | Easy | 2026-12-25 |
 | 2455 | [Average Value of Even Numbers That Are Divisible by Three](2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy | 2026-12-25 |
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates/) | Easy | 2026-12-25 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-25 |
@@ -27,5 +28,5 @@ Solved: 22 (Easy: 22, Medium: 0, Hard: 0)
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-25 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-25 |
 | 2032 | [Two Out of Three](2032-two-out-of-three/) | Easy | 2026-12-25 |
-| 2460 | [Apply Operations to an Array](2460-apply-operations-to-an-array/) | Easy | 2026-12-25 |
+| 2540 | [Minimum Common Value](2540-minimum-common-value/) | Easy | 2026-12-25 |
 <!-- LEETHUB:TABLE:END -->
