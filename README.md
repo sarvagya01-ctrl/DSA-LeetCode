@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 24 (Easy: 24, Medium: 0, Hard: 0)
+Solved: 25 (Easy: 25, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Solved: 24 (Easy: 24, Medium: 0, Hard: 0)
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates/) | Easy | 2026-12-29 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-29 |
 | 2549 | [Count Distinct Numbers on Board](2549-count-distinct-numbers-on-board/) | Easy | 2026-12-29 |
+| 3005 | [Count Elements With Maximum Frequency](3005-count-elements-with-maximum-frequency/) | Easy | 2026-12-29 |
 | 2660 | [Determine the Winner of a Bowling Game](2660-determine-the-winner-of-a-bowling-game/) | Easy | 2026-12-29 |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | 2026-12-29 |
 | 575 | [Distribute Candies](575-distribute-candies/) | Easy | 2026-12-29 |
@@ -29,5 +30,5 @@ Solved: 24 (Easy: 24, Medium: 0, Hard: 0)
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-29 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-29 |
 | 2032 | [Two Out of Three](2032-two-out-of-three/) | Easy | 2026-12-29 |
-| 3005 | [Count Elements With Maximum Frequency](3005-count-elements-with-maximum-frequency/) | Easy | 2026-12-29 |
+| 3079 | [Find the Sum of Encrypted Integers](3079-find-the-sum-of-encrypted-integers/) | Easy | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
