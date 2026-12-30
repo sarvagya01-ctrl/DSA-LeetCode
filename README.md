@@ -2,7 +2,7 @@
 leetcode problems solved 
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 26 (Easy: 26, Medium: 0, Hard: 0)
+Solved: 27 (Easy: 26, Medium: 1, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Solved: 26 (Easy: 26, Medium: 0, Hard: 0)
 | 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-30 |
 | 1822 | [Sign of the Product of an Array](1822-sign-of-the-product-of-an-array/) | Easy | 2026-12-30 |
 | 2164 | [Sort Even and Odd Indices Independently](2164-sort-even-and-odd-indices-independently/) | Easy | 2026-12-30 |
-| 2032 | [Two Out of Three](2032-two-out-of-three/) | Easy | 2026-12-30 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-30 |
+| 2032 | [Two Out of Three](2032-two-out-of-three/) | Easy | 2026-12-30 |
+| 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
